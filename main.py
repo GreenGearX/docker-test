@@ -1,5 +1,5 @@
 def main():
-    print("Hello from docker-test!")
+    print("Hello from docker-test! Let's get this publishing things started!")
 
 
 if __name__ == "__main__":
